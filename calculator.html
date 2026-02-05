@@ -1,57 +1,49 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/calculator.css">
-    <title>calculato</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculator</title>
 
+<link rel="stylesheet" href="calculator.css">
 </head>
+
 <body>
 
-    <button class="page-back" onclick="goBack()">⬅ Back</button>
+<button class="page-back" onclick="goBack()">⬅ Back</button>
 
-    <h1>Calculator</h1>
-    <div class="container">
-        <form action="">
-            <p>CASIO</p>
+<div class="calculator">
 
-            <input type="text" id="screen">
-            <br>
+    <h2>CASIO</h2>
 
-            <input class="button number" type="button" value="7" onclick="btnClick (value)">
-             <input class="button number" type="button" value="8" onclick="btnClick (value)">
-              <input class="button number" type="button" value="9" onclick="btnClick (value)">
-               <input class="button oparator " type="button" value="/" onclick="btnClick (value)">
+    <input type="text" id="screen" readonly>
 
-               <br>
+    <div class="buttons">
 
-                <input class="button number" type="button" value="4" onclick="btnClick (value)">
-             <input class="button number" type="button" value="5" onclick="btnClick (value)">
-              <input class="button number" type="button" value="6" onclick="btnClick (value)">
-               <input class="button oparator " type="button" value="*" onclick="btnClick (value)">
+        <button onclick="btnClick('7')">7</button>
+        <button onclick="btnClick('8')">8</button>
+        <button onclick="btnClick('9')">9</button>
+        <button class="op" onclick="btnClick('/')">÷</button>
 
-               <br>
+        <button onclick="btnClick('4')">4</button>
+        <button onclick="btnClick('5')">5</button>
+        <button onclick="btnClick('6')">6</button>
+        <button class="op" onclick="btnClick('*')">×</button>
 
-               
-                <input class="button number" type="button" value="1" onclick="btnClick (value)">
-             <input class="button number" type="button" value="2" onclick="btnClick (value)">
-              <input class="button number" type="button" value="3"onclick="btnClick (value)">
-               <input class="button oparator " type="button" value="+" onclick="btnClick (value)">
+        <button onclick="btnClick('1')">1</button>
+        <button onclick="btnClick('2')">2</button>
+        <button onclick="btnClick('3')">3</button>
+        <button class="op" onclick="btnClick('+')">+</button>
 
-               <br>
-               
-                <input class="button clear" type="button" value="C" onClick="clearScreen()" >
-             <input class="button number" type="button" value="0" onclick="btnClick(value)">
-              <input class="button result" type="button" value="=" onclick="findresult()">
-               <input class="button oparator " type="button" value="-"onclick="btnClick (value)">
-               
-        </form>
+        <button class="clear" onclick="clearScreen()">C</button>
+        <button onclick="btnClick('0')">0</button>
+        <button class="equal" onclick="findresult()">=</button>
+        <button class="op" onclick="btnClick('-')">−</button>
+
     </div>
+</div>
 
+<script src="calculator.js"></script>
 
-
-
-    <script src="/calculator.js"></script>
 </body>
 </html>

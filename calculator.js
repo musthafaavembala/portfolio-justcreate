@@ -19,3 +19,25 @@ function goBack() {
     // Go back to the previous page
     window.history.back();
 }
+
+function btnClick(val){
+    document.getElementById("screen").value += val;
+}
+
+function clearScreen(){
+    document.getElementById("screen").value = "";
+}
+
+function findresult(){
+    let x = document.getElementById("screen").value;
+    try{
+        document.getElementById("screen").value = eval(x);
+    }catch{
+        document.getElementById("screen").value = "Error";
+    }
+}
+
+function goBack(){
+    history.back();
+}
+
