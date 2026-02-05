@@ -1,0 +1,79 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(135deg, #020617, #1e293b);
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.profile-img {
+  width: 120px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 3px solid white;
+  margin-bottom: 15px;
+}
+
+/* Sections */
+section {
+  max-width: 900px;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+h2 {
+  margin-bottom: 10px;
+  color: #0f172a;
+}
+
+/* Skills */
+.skills span {
+  display: inline-block;
+  background: #1e293b;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+  margin: 5px;
+  font-size: 0.9rem;
+}
+.remover {
+     text-decoration: none;
+  color: #1e293b;
+}
+
+/* Projects */
+.project {
+  background: #e2e8f0;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.project:hover {
+  transform: translateY(-3px);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #020617;
+  color: white;
+  padding: 15px;
+}
