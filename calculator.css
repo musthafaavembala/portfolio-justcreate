@@ -1,4 +1,3 @@
- 
  *{
     box-sizing:border-box;
     margin:0;
@@ -6,16 +5,30 @@
     font-family:Arial, sans-serif;
 }
 
-/* WHITE PAGE BACKGROUND */
+/* Page background white */
 body{
     background:#ffffff;
     display:flex;
     justify-content:center;
-    align-items:center;
-    height:100vh;
+    align-items:flex-start;
+    min-height:100vh;
 }
 
-/* DARK CALCULATOR CARD */
+/* Back button top-left */
+.page-back{
+    position:fixed;
+    top:8px;
+    left:8px;
+    padding:8px 14px;
+    border:none;
+    border-radius:8px;
+    background:#374151;
+    color:white;
+    cursor:pointer;
+    z-index:1000;
+}
+
+/* Calculator dark card */
 .calculator{
     width:100%;
     max-width:350px;
@@ -24,6 +37,7 @@ body{
     padding:15px;
     border-radius:18px;
     box-shadow:0 10px 25px rgba(0,0,0,0.4);
+    margin-top:70px;  /* push down */
 }
 
 /* Screen */
@@ -37,7 +51,7 @@ body{
     border:none;
     border-radius:8px;
     background:#111827;
-    color:#fff;
+    color:white;
 }
 
 /* Grid buttons */
@@ -54,30 +68,18 @@ button{
     border-radius:12px;
     background:#374151;
     color:white;
-    cursor:pointer;
 }
 
-/* Button Colors */
-.op{
-    background:#2563eb;
-}
+/* Special colors */
+.op{ background:#2563eb; }
+.equal{ background:#16a34a; }
+.clear{ background:#dc2626; }
 
-.equal{
-    background:#16a34a;
-}
-
-.clear{
-    background:#dc2626;
-}
-
-/* Mobile Friendly */
+/* Mobile responsive */
 @media(max-width:480px){
-    body{
-        padding:10px;
-        height:auto;
-    }
 
     .calculator{
+        margin-top:90px;
         max-width:100%;
     }
 
@@ -85,31 +87,5 @@ button{
         height:65px;
         font-size:20px;
     }
-}
 
-/* Back button top-left */
-.page-back{
-    position: fixed;   /* screen-ൽ fix */
-    top: 12px;
-    left: 12px;
-
-    padding: 8px 14px;
-    border: none;
-    border-radius: 8px;
-
-    background: #374151;
-    color: white;
-    cursor: pointer;
-
-    z-index: 1000;
-}
-
-/* Mobile tweak */
-@media(max-width:480px){
-    .page-back{
-        top: 8px;
-        left: 8px;
-        padding: 6px 12px;
-        font-size: 14px;
-    }
 }
